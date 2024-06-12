@@ -1,4 +1,7 @@
 ## Sobre:
+
+![Slide 16_9 - 1 (1)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/20c7ebf3-f2e7-40ce-adfd-4f072030e581)
+
 > Este projeto tem como objetivo ser uma homenagem aos 470 anos da cidade de São Paulo, uma metrópole grandiosa e multicultural. Com uma população diversa e uma infinidade de locais e eventos para conhecer, São Paulo é um verdadeiro caldeirão cultural. Para celebrar essa rica diversidade e facilitar o acesso aos eventos da cidade, apresentamos o "Imagine Events", um aplicativo inovador desenvolvido em Flutter.
 
 #### O Que é o Imagine Events?
