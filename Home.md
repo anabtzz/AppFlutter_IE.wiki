@@ -6,24 +6,3 @@
 
 ***
 
-## Protótipo
-> Focado em um aplicativo minimalista e simples, as telas visam serem mais limpas e intuitivas para o usuário.
-
->Tendo escolhido a cor roxa **(#A3A4CD)** e tons mais claros e escuro da mesma.
-
-![Slide 16_9 - 1](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/c0a0845b-08dd-4289-8f92-e22d02fc73b5)
-
-***
-
-## Técnico do Protótipo
-
-***
-
-## Técnica dos Widgets
-
-***
-
-## Divisão Telas
-![Tela de Login (1)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/7f60d381-341b-4209-8e97-d87b1c500d76)
-
-***
