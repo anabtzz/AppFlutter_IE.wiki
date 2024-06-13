@@ -12,7 +12,7 @@
 ## Projeto 
 
 ### <h3 align=center> Tela de Cadastro e Login</h3>
-> <h3>Para o desenvolvimento dessas telas foram utilizadas:</h3>
+> Para o desenvolvimento dessas telas foram utilizadas:
 
 
 * **nome, email, senha:** Variáveis para armazenar os valores dos campos de entrada.
@@ -36,7 +36,7 @@
 ***
 
 ### <h3 align=center> Tela Home </h3>
-> <h3>Para o desenvolvimento dessa tela foi utilizadas:</h3>
+> Para o desenvolvimento dessa tela foi utilizadas:
 
 * **Home:** Um widget que possui estado, ou seja, pode ser reconstruído quando o estado muda.
 * **createState:** Método que cria a instância do estado associada ao widget.
@@ -58,7 +58,7 @@
 ***
 
 ### <h3 align=center> Tela Detalhes </h3>
-> <h3>Para o desenvolvimento dessa tela foi utilizadas:</h3>
+> Para o desenvolvimento dessa tela foi utilizadas:
 
 * **SingleChildScrollView:** Permite rolagem do conteúdo caso ele exceda a altura da tela.
 * **Column:** Organiza os widgets verticalmente.
@@ -66,6 +66,8 @@
 * **Text:** Exibe o nome, data, descrição (descri) e observações (obs) do evento com diferentes estilos.
 * **Padding:** Adiciona espaçamento ao redor do texto.
 * **ElevatedButton:** Botão estilizado para realizar alguma ação (por exemplo, abrir um site).
+
+***
 
 ### <h3 align=center> Tela Favoritos </h3>
 > O desenvolvimento da tela Favoritos será realizado na próxima versão do App, dado ao fato do uso de _**Provider**_ que não foi solicitado
