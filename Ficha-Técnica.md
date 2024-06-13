@@ -1,5 +1,5 @@
-### <h3 align=center> Tela Home </h3>
-> Para o desenvolvimento dessa tela foi utilizadas:
+### <h3 align=center> Tela de Cadastro e Login </h3>
+> Para o desenvolvimento dessas telas foram utilizadas:
 
 * **nome, email, senha:** Variáveis para armazenar os valores dos campos de entrada.
 * **Scaffold:** Estrutura base de layout que fornece a estrutura visual da tela.
