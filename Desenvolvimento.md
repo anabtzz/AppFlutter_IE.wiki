@@ -11,65 +11,42 @@
 
 ## Projeto 
 
-### <h3 align=center> Tela de Cadastro e Login</h3>
-> Para o desenvolvimento dessas telas foram utilizadas:
+### <h3 align=center> Tela 1 e 2</h3>
+
+![Slide 16_9 - 2 (6)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/360c925a-35db-4bd0-93a1-5e3f3b062f6f)
 
 
-* **nome, email, senha:** Variáveis para armazenar os valores dos campos de entrada.
-* **Scaffold:** Estrutura base de layout que fornece a estrutura visual da tela.
-* **backgroundColor:** Define a cor de fundo da tela.
-* **Center:** Centraliza o conteúdo child.
-* **SingleChildScrollView:** Permite que o conteúdo role se for maior que a tela.
-* **Column:** Organiza os widgets em uma coluna.
-* **Icon:** Exibe um ícone de usuário.
-* **SizedBox:** Cria espaços verticais entre os widgets.
-* **Text:** Exibe o texto "SEJA BEM VINDO(A)".
-* **Card:** Um cartão com sombras e bordas arredondadas.
-* **Padding:** Adiciona preenchimento ao redor do formulário.
-* **Form:** Contém e gerencia os campos de entrada.
-* **TextFormField:** Campos de entrada de texto.
-* **validator:** Função para validar a entrada.
-* **onSaved:** Função chamada ao salvar o formulário.
-* **GestureDetector:** Detecta toques para navegar para a página de login.
-* **ElevatedButton:** Botão que valida e salva o formulário, e navega para a página inicial se os dados forem válidos.
+> As telas de Cadastro e de Login são as telas que o usuario, quando entrar, sera direcionado.
+
+> Sendo obrigatória a entrada de algum dado, o usuário preencherá o formulário e e em seguida clicar no botão cadastrar/logar, que redicionar o usuário para a tela home que mostra todos os eventos
 
 ***
 
-### <h3 align=center> Tela Home </h3>
-> Para o desenvolvimento dessa tela foi utilizadas:
+### <h3 align=center> Tela 3 </h3>
 
-* **Home:** Um widget que possui estado, ou seja, pode ser reconstruído quando o estado muda.
-* **createState:** Método que cria a instância do estado associada ao widget.
-* **_selectedIndex:** Armazena o índice da aba selecionada no BottomNavigationBar.
-* selecionada: Lista de eventos selecionados pelo usuário.
-* **_onItemTapped:** Atualiza o índice selecionado e navega para as páginas de favoritos ou login conforme o índice.
-* **AppBar:** Barra superior com título centralizado.
-* **backgroundColor:** Define a cor de fundo da barra de navegação.
-* **title:** Título da aplicação com estilo personalizado.
-* **ListView.separated:** Lista de eventos com separadores entre os itens.
-* **ListTile:** Widget que exibe os eventos.
-* **leading:** Exibe o ícone do evento ou um CircleAvatar com ícone de verificação se o evento estiver selecionado.
-* **onLongPress:** Adiciona ou remove o evento da lista de selecionados ao pressionar e segurar.
-* **onTap:** Navega para a página de detalhes do evento ao tocar no evento.
-* **BottomNavigationBar:** Barra de navegação inferior com três itens (Home, Favorita, LogOut).
-* **currentIndex:** Índice do item atualmente selecionado.
-* **onTap:** Chama o método _onItemTapped ao tocar em um item da barra.
+![Slide 16_9 - 2 (7)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/1b0dcf3d-7a4d-456c-800b-78e166c49243)
+
+> Na tela home estará disponível todos os eventos que são mais interessantes para o publico, levando de festivais de musica tanto do rock e sertanejo, até eventos culturais como o k-festival.
+
+> Podendo ser feita a seleção de eventos pressionando e segurando e adicionando aos favoritos.
 
 ***
 
-### <h3 align=center> Tela Detalhes </h3>
-> Para o desenvolvimento dessa tela foi utilizadas:
+### <h3 align=center> Tela 4 </h3>
 
-* **SingleChildScrollView:** Permite rolagem do conteúdo caso ele exceda a altura da tela.
-* **Column:** Organiza os widgets verticalmente.
-* **Image.asset:** Exibe a imagem do evento.
-* **Text:** Exibe o nome, data, descrição (descri) e observações (obs) do evento com diferentes estilos.
-* **Padding:** Adiciona espaçamento ao redor do texto.
-* **ElevatedButton:** Botão estilizado para realizar alguma ação (por exemplo, abrir um site).
+![Slide 16_9 - 2 (8)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/7b4a38de-ee94-44be-8cbf-103baea29b11)
 
-***
-
-### <h3 align=center> Tela Favoritos </h3>
 > O desenvolvimento da tela Favoritos será realizado na próxima versão do App, dado ao fato do uso de _**Provider**_ que não foi solicitado
+
+> Sendo selecionado o evento e adicionado, ele aparecerá nesta tela, sendo a mesma medida da home.
+
+***
+
+### <h3 align=center> Tela 5 </h3>
+
+![Slide 16_9 - 2 (9)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/74e0b7e4-0ee6-4ca7-b4d0-cf971fce531c)
+
+> Apenas selecionando o evento desejado ele redireciona o usuário para a tela de detalhes informando o Nome, Data, Descrição e um botão que levara o usuário ao site ou redes sociais oficiais do evento.
+
 
 
