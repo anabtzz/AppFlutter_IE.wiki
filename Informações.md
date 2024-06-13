@@ -9,9 +9,9 @@
 
 ## Relatório
 
-O motivo do trabalho que originalmente era para ser em dupla, foi feita somente por mim é pelo fato de minha dupla Jeferson, não se comprometer e não ter responsabilidades com os trabalho do curso.
+O motivo do trabalho que originalmente era para ser em dupla, foi feita somente por mim, é pelo fato de minha dupla Jeferson, não se comprometeu e não teve responsabilidades com os trabalho do curso.
 
-Em palavras dele "Admito que eu n queria fazer esse projeto".
+Em palavras dele _"Admito que eu n queria fazer esse projeto"_.
 
 Felizmente fui informada no começo do segundo bimestre que na antiga dupla dele, ele teve o mesmo comportamento.
 
