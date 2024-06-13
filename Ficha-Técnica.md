@@ -1,3 +1,5 @@
+![Slide 16_9 - 1 (1)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/6f22a35d-b4b5-4790-832b-db4a6d214f9e)
+
 ### <h3 align=center> Tela de Cadastro e Login </h3>
 > Para o desenvolvimento dessas telas foram utilizadas:
 
