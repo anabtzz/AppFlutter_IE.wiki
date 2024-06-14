@@ -45,7 +45,7 @@ _"vc fez o seu e nem avisou nada"_
 
 _"Falasse para mim que precisa-se dos diagramas"_
 
-_"Admito que eu n queria fazer esse projeto pq tava com pouco saco de fazer"_
+_"Admito que eu n queria fazer esse projeto pq tava com pouco saco de fazer essa merda"_
 
 _"Aí teria que ficar virando noite para fazer mais um projeto que a professora acredito que n veria. E sabe n quero saber de ficar passando o que eu passei ano passado de ficar dando minha vida para fazer algo que vai servir de avaliação e vai ser esquecido completamente"_
 
