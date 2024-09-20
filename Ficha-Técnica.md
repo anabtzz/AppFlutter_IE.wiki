@@ -54,6 +54,7 @@
 * **Text:** Exibe o nome, data, descrição (descri) e observações (obs) do evento com diferentes estilos.
 * **Padding:** Adiciona espaçamento ao redor do texto.
 * **ElevatedButton:** Botão estilizado para realizar alguma ação (por exemplo, abrir um site).
+* **launchURL:** Permite que leve da aplicação para um link externo.
 
 ***
 
