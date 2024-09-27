@@ -1,11 +1,9 @@
 ![Slide 16_9 - 1 (1)](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/6f22a35d-b4b5-4790-832b-db4a6d214f9e)
 
-### <h3 align=center> Tela de Cadastro e Login </h3>
-> Para o desenvolvimento dessas telas foram utilizadas:
 
 ### <h3 align=center> Tela Inicio</h3>
 
-
+> Para o desenvolvimento dessa tela foi utilizadas:
 * **Scaffold:** Proporciona a estrutura visual da tela, aqui com um fundo lilás `(Color(0xFFB2A5D4)).`
 * **Center:** Centraliza o conteúdo na tela.
 * **Column:** Organiza os widgets verticalmente.
@@ -16,6 +14,8 @@
 * **ElevatedButton.icon:** Um botão elevado com ícone e texto.
 ``
 ***
+### <h3 align=center> Tela de Cadastro e Login </h3>
+> Para o desenvolvimento destas telas foi utilizadas:
 
 * **nome, email, senha:** Variáveis para armazenar os valores dos campos de entrada.
 * **Scaffold:** Estrutura base de layout que fornece a estrutura visual da tela.
