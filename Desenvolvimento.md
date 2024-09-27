@@ -5,7 +5,7 @@
 
 ![Slide 16_9 - 1](https://github.com/anabtzz/AppFlutter_IE/assets/128055760/c0a0845b-08dd-4289-8f92-e22d02fc73b5)
 
-> Link do vídeo do aplicativo: https://youtube.com/shorts/zD0YHcUr9Ek?feature=share
+> Link do vídeo do aplicativo: https://youtu.be/y2QusaNGe10
 
 ***
 
