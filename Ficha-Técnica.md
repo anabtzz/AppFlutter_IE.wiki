@@ -3,6 +3,20 @@
 ### <h3 align=center> Tela de Cadastro e Login </h3>
 > Para o desenvolvimento dessas telas foram utilizadas:
 
+### <h3 align=center> Tela Inicio</h3>
+
+
+* **Scaffold:** Proporciona a estrutura visual da tela, aqui com um fundo lilás `(Color(0xFFB2A5D4)).`
+* **Center:** Centraliza o conteúdo na tela.
+* **Column:** Organiza os widgets verticalmente.
+* **mainAxisAlignment:** Centraliza os widgets no eixo vertical.
+* **Image.asset:** Exibe uma imagem da pasta assets, aqui a logo do aplicativo.
+* **width e height:** Ajustam o tamanho da logo
+* **SizedBox:** Define o tamanho do botão `(largura: 300, altura: 50).`
+* **ElevatedButton.icon:** Um botão elevado com ícone e texto.
+``
+***
+
 * **nome, email, senha:** Variáveis para armazenar os valores dos campos de entrada.
 * **Scaffold:** Estrutura base de layout que fornece a estrutura visual da tela.
 * **backgroundColor:** Define a cor de fundo da tela.
@@ -53,10 +67,6 @@
 * **Image.asset:** Exibe a imagem do evento.
 * **Text:** Exibe o nome, data, descrição (descri) e observações (obs) do evento com diferentes estilos.
 * **Padding:** Adiciona espaçamento ao redor do texto.
-* **ElevatedButton:** Botão estilizado para realizar alguma ação (por exemplo, abrir um site).
+* **ElevatedButton:** Botão estilizado para realizar a ação de abrir o site do evento selecionado
 * **launchURL:** Permite que leve da aplicação para um link externo.
 
-***
-
-### <h3 align=center> Tela Favoritos </h3>
-> O desenvolvimento da tela Favoritos será realizado na próxima versão do App, dado ao fato do uso de _**Provider**_ que não foi solicitado
